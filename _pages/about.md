@@ -39,7 +39,7 @@ redirect_from:
     <div class="container">
         <div class="text">
             <p>I am an Associate Professor in <a href='https://cies.hhu.edu.cn/'>College of Computer Science & Software Engineering</a> at <a href='https://www.hhu.edu.cn/'>Hohai University</a>. I obtained my Ph.D. degree from <a href='https://cs.nju.edu.cn/'>Department of Computer Science & Technology</a> in <a href='https://www.nju.edu.cn/main.htm'>Nanjing University</a> in 2022, where I was very fortunate to be advised by Prof. <a href='https://cs.nju.edu.cn/zhouzh/index.htm'>Zhi-Hua Zhou</a>. Before that, I received my B.Sc. degree from <a href='https://bs.ustc.edu.cn/chinese/teacher-8.html'>Department of Statistics</a> in <a href='https://www.ustc.edu.cn/'>University of Science and Technology of China</a> in 2017.<br><br>
-            My research interests include <b>artificial intelligence</b>, <b>machine learning</b>, and <b>optimization</b>. I mainly focus on building the theoretical foundation of ensemble learning, and application to solve complex optimization problems in water resources. I have published 20+ papers in AI related journals (TKDD, TMC, PR, NN) and conferences (ICML, NeurIPS, ICLR). I am a recipient of the Hong Kong Scholars Award (2024) and have hosted the National Natural Science Foundation of China for Young Scholars (2024) and the China Postdoctoral Science Foundation Special Founding (2023). Here are my <a href='papers/lyu2026cv.pdf'>Resume</a> & <a href='papers/吕沈欢简历.pdf'>中文简历</a>. <br><br></p>
+            My research interests include <b>artificial intelligence</b>, <b>machine learning</b>, and <b>optimization</b>. I mainly focus on building the theoretical foundation of ensemble learning, and application to solve complex optimization problems in water resources. I have published 20+ papers in AI related journals (TKDD, TMC, PR, NN) and conferences (ICML, NeurIPS, ICLR, AAAI). I am a recipient of the Hong Kong Scholars Award (2024) and have hosted the National Natural Science Foundation of China for Young Scholars (2024) and the China Postdoctoral Science Foundation Special Founding (2023). Here are my <a href='papers/lyu2026cv.pdf'>Resume</a> & <a href='papers/吕沈欢简历.pdf'>中文简历</a>. <br><br></p>
         </div>
         <div class="image">
             <img src="images/hhu.svg" alt='sym' width="60%">
@@ -75,7 +75,8 @@ Feel free to send me an email with your resume and a document stating your resea
 2024: [Zhong-Shi Chen 陈仲石] (保研南大); [Jin-Han Xin 辛金韩] (保研东南)<br>
 2025: [Guang-Hao Ding 丁广浩] (保研东大); [Xun-Hao Zheng 郑旬澔] (保研河海); [Ying Zhou 周滢] (保研河海); [Wen Ye 叶玟] (保研河海); [Yuan Cai 蔡远] (考研河海)<br>
 2026: [Xiao-Tong Liu 刘晓彤] (保研中科大)<br>
-2027: [Ling-Feng Wang 汪凌烽]; [Fu-Zhao Xu 徐福照]; [Si-Yuan Yao 姚斯元]; [Sen-Bai Zhang 张森柏]; [Cheng-Yi Tang 汤铖轶]; [Hui-Jing Shen 沈慧晶]; [Zhi-Xiang Cao 曹智翔]<br>
+2027: [Ling-Feng Wang 汪凌烽] (AAAI 1篇); [Fu-Zhao Xu 徐福照]; [Si-Yuan Yao 姚斯元]; [Sen-Bai Zhang 张森柏]; [Cheng-Yi Tang 汤铖轶]; [Zhi-Xiang Cao 曹智翔]<br>
+2028: [Hui-Jing Shen 沈慧晶]<br>
 
 
 <b>Collected Seminars</b><br>
@@ -121,6 +122,7 @@ In: Proceedings of the 22nd IEEE International Conference on Sensing, Communicat
 
 
 # 📝 Publications 
+
 
 - [[MLJ 2026]](https://link.springer.com/article/10.1007/s10994-026-07165-0) Grid-based Decision Tree Learning. [[paper]](papers/zheng2026grid.pdf) [[bib]](papers/zheng2026grid.html)<br>
 Qin-Cheng Zheng, Shao-Qun Zhang, **Shen-Huan Lyu**, Yuan Jiang, and Zhi-Hua Zhou.<br>
