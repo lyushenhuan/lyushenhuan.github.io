@@ -123,6 +123,15 @@ In: Proceedings of the 22nd IEEE International Conference on Sensing, Communicat
 
 # 📝 Publications 
 
+- [ICLR 2027] MOGF/D: Decomposition and Cooperation in Gradient Flow for Pareto Set Learning. <br>
+**Shen-Huan Lyu**, Bo Xue, Baoliu Ye, and Qingfu Zhang. <br> 
+In: Proceedings of the 15th International Conference on Learning Representations, Just Accepted, 2027.
+
+
+- [AAAI 2027] Revisiting Cross-Modal Representation Geometry: Spectral Alignment–Uniformity Mismatch for Train-Free Calibration. <br>
+Lingfeng Wang and **Shen-Huan Lyu**<sup>#</sup>. <br>
+In: Proceedings of the 41st AAAI Conference on Artificial Intelligence, Just Accepted, 2027.
+
 
 - [[MLJ 2026]](https://link.springer.com/article/10.1007/s10994-026-07165-0) Grid-based Decision Tree Learning. [[paper]](papers/zheng2026grid.pdf) [[bib]](papers/zheng2026grid.html)<br>
 Qin-Cheng Zheng, Shao-Qun Zhang, **Shen-Huan Lyu**, Yuan Jiang, and Zhi-Hua Zhou.<br>
