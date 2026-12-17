@@ -125,12 +125,12 @@ In: Proceedings of the 22nd IEEE International Conference on Sensing, Communicat
 
 - [ICLR 2027] MOGF/D: Decomposition and Cooperation in Gradient Flow for Pareto Set Learning. <br>
 **Shen-Huan Lyu**, Bo Xue, Baoliu Ye, and Qingfu Zhang. <br> 
-In: Proceedings of the 15th International Conference on Learning Representations, Just Accepted, 2027.
+In: Proceedings of the 15th International Conference on Learning Representations, Just Accepted, 2027. **(CCF A)**
 
 
 - [AAAI 2027] Revisiting Cross-Modal Representation Geometry: Spectral Alignment–Uniformity Mismatch for Train-Free Calibration. <br>
 Lingfeng Wang and **Shen-Huan Lyu**<sup>#</sup>. <br>
-In: Proceedings of the 41st AAAI Conference on Artificial Intelligence, Just Accepted, 2027.
+In: Proceedings of the 41st AAAI Conference on Artificial Intelligence, Just Accepted, 2027. **(CCF A)**
 
 
 - [[MLJ 2026]](https://link.springer.com/article/10.1007/s10994-026-07165-0) Grid-based Decision Tree Learning. [[paper]](papers/zheng2026grid.pdf) [[bib]](papers/zheng2026grid.html)<br>
@@ -226,7 +226,7 @@ In: Proceedings of the 33rd IEEE/ACM International Symposium on Quality of Servi
 
 - [[ICLR 2025]](https://iclr.cc/virtual/2025/poster/28117) Offline Model-Based Optimization by Learning to Rank. [[paper]](papers/tan2025offline.pdf) [[bib]](papers/tan2025offline.html) <br>
 Rong-Xi Tan, Ke Xue, **Shen-Huan Lyu**, Haopu Shang, Yao Wang, Yaoyuan Wang, Sheng Fu, and Chao Qian<br>
-In: Proceedings of the 13th International Conference on Learning Representations, pp. 1-17, Singapore, 2025.
+In: Proceedings of the 13th International Conference on Learning Representations, pp. 1-17, Singapore, 2025. **(CCF A)**
 </div>
 </div>
 
