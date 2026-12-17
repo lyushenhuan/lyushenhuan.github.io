@@ -75,7 +75,7 @@ Feel free to send me an email with your resume and a document stating your resea
 2024: [Zhong-Shi Chen 陈仲石] (保研南大); [Jin-Han Xin 辛金韩] (保研东南)<br>
 2025: [Guang-Hao Ding 丁广浩] (保研东大); [Xun-Hao Zheng 郑旬澔] (保研河海); [Ying Zhou 周滢] (保研河海); [Wen Ye 叶玟] (保研河海); [Yuan Cai 蔡远] (考研河海)<br>
 2026: [Xiao-Tong Liu 刘晓彤] (保研中科大)<br>
-2027: [Ling-Feng Wang 汪凌烽] (AAAI 1篇); [Fu-Zhao Xu 徐福照]; [Si-Yuan Yao 姚斯元]; [Sen-Bai Zhang 张森柏]; [Cheng-Yi Tang 汤铖轶]; [Zhi-Xiang Cao 曹智翔]<br>
+2027: [Ling-Feng Wang 汪凌烽] (CCF-A类会议AAAI 1篇); [Fu-Zhao Xu 徐福照]; [Si-Yuan Yao 姚斯元]; [Sen-Bai Zhang 张森柏]; [Cheng-Yi Tang 汤铖轶]; [Zhi-Xiang Cao 曹智翔]<br>
 2028: [Hui-Jing Shen 沈慧晶]<br>
 
 
